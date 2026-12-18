@@ -36,4 +36,6 @@ Notifications show your running timer outside the app. On supported phones, **Se
 
 [Open an issue](../../issues/new/choose) with a bug report or an idea. If something went wrong, tell us which screen you were on, what you tapped and what happened. **Settings → Copy version details** copies just the app version and Android API level.
 
+If you cannot open the app, choose **Install or update help** and give the version shown on the Releases page.
+
 Issues are public. Use made-up examples and keep backups, logs, personal information and workout screenshots private. The screenshots above use fictional workout data.

@@ -28,7 +28,6 @@ body:
         - Progress and bodyweight
         - Backup and restore
         - Settings or appearance
-        - Installing or updating
         - Something else
     validations:
       required: true
