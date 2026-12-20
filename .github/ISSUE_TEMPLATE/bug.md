@@ -4,19 +4,14 @@ about: Tell us what went wrong so we can reproduce it.
 title: "[Bug] "
 ---
 
-<!-- Issues are public. Use fictional examples. Leave out personal information,
-real workout data, logs, screenshots and backups. If your history looks wrong,
-keep a private backup before making changes. -->
+> This report may become public. Use made-up examples. Leave out personal details, real workouts, logs, screenshots and backups.
 
 **App and Android versions**
-In Settings, tap Copy version details and paste the result here.
+Tap **Settings → Copy version details** and paste the result here. If the app won't open, choose **Install or update help** instead.
 
 **Which screen were you on?**
 
-**How can we reproduce it?**
-1.
-2.
-3.
+**What did you tap, in order?**
 
 **What did you expect to happen?**
 

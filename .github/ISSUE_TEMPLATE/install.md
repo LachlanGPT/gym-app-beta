@@ -4,11 +4,10 @@ about: Use this if you cannot install the APK or open the app to check its versi
 title: "[Install] "
 ---
 
-<!-- Issues are public. Leave out personal details, screenshots, logs and backups.
-If an update fails, keep your existing installation to protect your history. -->
+> Keep your existing app installed to protect your history. This report may become public. Leave out personal details, screenshots, logs and backups.
 
 **Which beta did you download?**
-Use the version on the Releases page.
+Give the APK filename from the Releases page.
 
 **Which Android version are you using?**
 Look in your phone's Settings under About phone. Only the Android version is needed.

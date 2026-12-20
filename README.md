@@ -1,41 +1,51 @@
 # Gym App for Android
 
-**Plan your week, log your sets and see what you lifted last time.** Gym App works offline, uses kilograms and needs no account. There are no ads or analytics.
+Plan your workouts, see what you lifted last time and log each set in kilograms. Gym App works offline, with no account, ads or analytics.
 
-[Beta downloads](../../releases) · [Report a bug or suggest a change](../../issues/new/choose) · [Privacy and backups](PRIVACY.md)
-
-<img src="workout.png" width="244" alt="Weekly training days and the next routine in the light theme"> <img src="logging.png" width="244" alt="Two completed chest press sets with a running rest timer in the dark theme"> <img src="progress.png" width="244" alt="Volume chart with a text breakdown of two sample workouts">
+**[Get Beta 5](../../releases)** · [Privacy and backups](PRIVACY.md) · [Report a problem or suggest an improvement](../../issues/new/choose)
 
 ## Install or update
 
-1. On a phone running **Android 8.0 or later**, open [Releases](../../releases) and choose the newest beta.
-2. Under **Assets**, download the file ending in `.apk`. The `.sha256` file is its checksum. The source archives contain this page and the feedback forms.
-3. Open the APK on your phone. If Android asks, allow installation from the app you used to open it. You can turn that permission off afterwards.
+**Updating?** First open **Settings → Export to a file** in your current beta and save a private copy. Install over the existing app. If the update fails, keep your current app and [ask for help](../../issues/new/choose). Uninstalling can erase your workouts.
 
-**Updating?** Export your history under **Settings** first, then install the new APK over the old one. If Android rejects the update, keep your existing installation and report the error. Uninstalling can remove your history.
+1. On a phone with **Android 8.0 or later**, open [Releases](../../releases) and choose **Gym App for Android · Beta 5**.
+2. Expand **Assets** and tap **`Gym-App-0.2.0-beta.5.apk`**. That’s the installer. You can skip the checksum (`.sha256`) and source archives.
+3. Open the downloaded file and tap **Install** or **Update**. If Android asks, allow the app you used to open the file to install it. You can turn that permission off afterwards.
 
-## Try a workout
+## Your first workout
 
-| Screen | What to try |
+<img src="workout.png" width="244" alt="Workout shows four training days this week and offers Start workout and Preview routine for Upper A"> <img src="logging.png" width="244" alt="Two chest press sets at 45 kg, with 10 and 9 reps, and a one-minute rest countdown"> <img src="progress.png" width="244" alt="The heaviest barbell squat rises from 50 kg to 60 kg over six workouts">
+
+*These screenshots show the New theme with fictional workouts.*
+
+1. In **Workout**, tap **Preview routine** to see the exercises and targets. Tap **Start** when you’re ready. To change the plan, go to **Splits → Edit routine**.
+2. Enter the weight and reps for each set. Use seconds for holds. Tick **Done** to log a set and start the rest timer. If the box suggests a previous count, Done uses it unless you type a new one.
+3. Tap **Finish** to keep the ticked sets. If you leave before finishing, choose **Resume** to continue.
+4. Open **Workout → History** to find a workout by routine or date. Tap a saved set to correct it. Use **Progress** to find an exercise or log your bodyweight.
+
+## Read a chart
+
+In **Progress**, tap an exercise, then a dot or an arrow to see a workout’s date and value.
+
+| Measure | What it shows |
 | --- | --- |
-| Workout | Start Upper A, enter kg and reps, then tick **Done**. Hold exercises use seconds. |
-| Splits | Customise the four-day upper/lower plan or create your own routine. Renaming an exercise also changes its name in History. |
-| Progress | Tap a training date to review a session. Pick an exercise to see charts or log your bodyweight separately. |
-| Settings | Switch between New and OG, configure vibration alerts or export your history. |
+| **Heaviest set** | The most weight you used for one set. In the example above, that’s **60 kg**. |
+| **Total volume** | Multiply each set’s weight by its reps, then add those results for that exercise. Two sets of 8 at 50 kg give 800 kg of volume and a heaviest set of 50 kg. |
+| **Best reps** or **Longest hold** | The most reps or seconds in a single set. |
+| **Est. 1-rep max** | An estimate for a single rep, calculated from the weight lifted and reps completed. |
+| **Least assistance** | The lowest machine assistance you used. Less assistance means you did more of the work. |
 
-### While you train
+The choices depend on the exercise. For an assisted machine, enter the assistance shown on the machine. An exercise name containing “assist” tells the app to track assistance. Renaming an exercise changes its name in past workouts too.
 
-- **Done** starts the rest timer. If the empty reps field suggests a previous count, ticking Done saves that number. Type a different count to override it.
-- **Fill remaining kg** copies the first set’s weight to unfinished sets. Completed weights stay put.
-- Mark a set with **Fail** if you took it to failure. If you remove a set by mistake, tap **Undo**.
-- Tap **Finish** to save the ticked sets. Leaving the screen keeps your session available under **Resume**.
+## While you train
 
-Notifications show your running timer outside the app. On supported phones, **Settings → Alarms and reminders** lets you allow precise background alerts. Without that permission, Android can delay them.
+- **Fill remaining kg** copies the first weight to unfinished sets. On smaller screens it may say **Fill kg**.
+- **Fail** (or **F** in OG) marks a set taken to failure. If you remove the last set by mistake, tap **Undo** while it’s visible.
+- Rest alerts use vibration only. You can log sets with notifications off. Check **Settings → Rest alerts** if the countdown is missing outside the app or alerts arrive late. Android can delay background alerts.
+- **Import from a file** replaces your current records after confirmation. [How to keep a backup](PRIVACY.md)
 
-## Help improve the beta
+## Feedback
 
-[Open an issue](../../issues/new/choose) with a bug report or an idea. If something went wrong, tell us which screen you were on, what you tapped and what happened. **Settings → Copy version details** copies just the app version and Android API level.
+[Choose a report](../../issues/new/choose). For a bug, tap **Settings → Copy version details**. This copies only the app version and Android API level. If you can’t open the app, choose **Install or update help** and give the version you downloaded.
 
-If you cannot open the app, choose **Install or update help** and give the version shown on the Releases page.
-
-Issues are public. Use made-up examples and keep backups, logs, personal information and workout screenshots private. The screenshots above use fictional workout data.
+Treat reports as public. Use made-up examples and leave out personal details, real workouts, screenshots, backup files and logs.
