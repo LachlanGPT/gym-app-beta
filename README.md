@@ -2,14 +2,14 @@
 
 Plan your workouts, see what you lifted last time and log each set in kilograms. Gym App works offline, with no account, ads or analytics.
 
-**[Get Beta 6](../../releases)** · [Privacy and backups](PRIVACY.md) · [Report a problem or suggest an improvement](../../issues/new/choose)
+**[Get Beta 7](../../releases)** · [Privacy and backups](PRIVACY.md) · [Report a problem or suggest an improvement](../../issues/new/choose)
 
 ## Install or update
 
 **Updating?** First open **Settings → Export to a file** in your current beta and save a private copy. Install over the existing app. If the update fails, keep your current app and [ask for help](../../issues/new/choose). Uninstalling can erase your workouts.
 
-1. On a phone with **Android 8.0 or later**, open [Releases](../../releases) and choose **Gym App for Android · Beta 6**.
-2. Expand **Assets** and tap **`Gym-App-0.2.0-beta.6.apk`**. That’s the installer. You can skip the checksum (`.sha256`) and source archives.
+1. On a phone with **Android 8.0 or later**, open [Releases](../../releases) and choose **Gym App for Android · Beta 7**.
+2. Expand **Assets** and tap **`Gym-App-0.2.0-beta.7.apk`**. That’s the installer. You can skip the checksum (`.sha256`) and source archives.
 3. Open the downloaded file and tap **Install** or **Update**. If Android asks, allow the app you used to open the file to install it. You can turn that permission off afterwards.
 
 ## Your first workout
@@ -29,7 +29,7 @@ When you add, create or swap an exercise, check its sets and min–max reps firs
 
 ## Read a chart
 
-In **Progress**, tap an exercise, then a dot or an arrow to see a workout’s date and value. Drop sets are left out of charts, gains and summaries.
+In **Progress**, tap an exercise, then a dot or an arrow to see a workout’s date and value. Opening an exercise picks **Total reps** after extra reps at the same weight, or **Heaviest set** after every set got heavier; you can tap another measure yourself. Drop-tagged exercises are left out of charts, gains and summaries.
 
 | Measure | What it shows |
 | --- | --- |
@@ -46,7 +46,7 @@ The choices depend on the exercise. For an assisted machine, enter the assistanc
 
 - **Fill remaining kg** copies the first weight to unfinished sets. On smaller screens it may say **Fill kg**.
 - **Fail** (or **F** in OG) marks a set taken to failure. If you remove the last set by mistake, tap **Undo** while it’s visible.
-- **Drop** (or **D** in OG) marks a drop set. It stays in History and backups, and you can change it later in History, but it is left out of Progress.
+- Open an exercise’s **⋮** menu and tick **Drop set** (or untick it later in **History**) to tag that whole exercise. Only the tag changes; its weights, reps and ticks stay as they were. It stays in History and backups but is left out of Progress.
 - Progress rewards more weight on every matching set first. More reps at the same weight also count, but a lighter weight with more reps never does.
 - Rest alerts use vibration only. You can log sets with notifications off. Check **Settings → Rest alerts** if the countdown is missing outside the app or alerts arrive late. Android can delay background alerts.
 - **Import from a file** replaces your current records after confirmation. [How to keep a backup](PRIVACY.md)
