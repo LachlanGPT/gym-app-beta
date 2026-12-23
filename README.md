@@ -2,14 +2,14 @@
 
 Plan your workouts, see what you lifted last time and log each set in kilograms. Gym App works offline, with no account, ads or analytics.
 
-**[Get Beta 7](../../releases)** · [Privacy and backups](PRIVACY.md) · [Report a problem or suggest an improvement](../../issues/new/choose)
+**[Get Beta 8](../../releases)** · [Privacy and backups](PRIVACY.md) · [Report a problem or suggest an improvement](../../issues/new/choose)
 
 ## Install or update
 
 **Updating?** First open **Settings → Export to a file** in your current beta and save a private copy. Install over the existing app. If the update fails, keep your current app and [ask for help](../../issues/new/choose). Uninstalling can erase your workouts.
 
-1. On a phone with **Android 8.0 or later**, open [Releases](../../releases) and choose **Gym App for Android · Beta 7**.
-2. Expand **Assets** and tap **`Gym-App-0.2.0-beta.7.apk`**. That’s the installer. You can skip the checksum (`.sha256`) and source archives.
+1. On a phone with **Android 8.0 or later**, open [Releases](../../releases) and choose **Gym App for Android · Beta 8**.
+2. Expand **Assets** and tap **`Gym-App-0.2.0-beta.8.apk`**. That’s the installer. You can skip the checksum (`.sha256`) and source archives.
 3. Open the downloaded file and tap **Install** or **Update**. If Android asks, allow the app you used to open the file to install it. You can turn that permission off afterwards.
 
 ## Your first workout
@@ -45,7 +45,7 @@ The choices depend on the exercise. For an assisted machine, enter the assistanc
 ## While you train
 
 - **Fill remaining kg** copies the first weight to unfinished sets. On smaller screens it may say **Fill kg**.
-- **Fail** (or **F** in OG) marks a set taken to failure. If you remove the last set by mistake, tap **Undo** while it’s visible.
+- **Fail** (or **F** in OG) marks a set taken to failure. Tap **− Set** to remove the last set. If you remove sets by mistake, tap **Undo** while it’s visible to bring them all back.
 - Open an exercise’s **⋮** menu and tick **Drop set** (or untick it later in **History**) to tag that whole exercise. Only the tag changes; its weights, reps and ticks stay as they were. It stays in History and backups but is left out of Progress.
 - Progress rewards more weight on every matching set first. More reps at the same weight also count, but a lighter weight with more reps never does.
 - Rest alerts use vibration only. You can log sets with notifications off. Check **Settings → Rest alerts** if the countdown is missing outside the app or alerts arrive late. Android can delay background alerts.
